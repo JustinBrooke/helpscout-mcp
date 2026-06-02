@@ -1,0 +1,26 @@
+{
+  "name": "helpscout-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for full HelpScout inbox control. 10 tools: list, search, read, reply, close, spam, delete, tag, note, update. Works with Hermes Agent, Claude Desktop, or any MCP client.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "helpscout-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "helpscout", "help-scout", "support", "ai-agent", "hermes"],
+  "author": "AgentSkills.ai",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentskills/helpscout-mcp"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
