@@ -41,7 +41,7 @@ Copy your **App ID** (Client ID) and **App Secret** (Client Secret).
 ### 2. Clone and Install
 
 ```bash
-git clone https://github.com/agentskills/helpscout-mcp.git
+git clone https://github.com/JustinBrooke/helpscout-mcp.git
 cd helpscout-mcp
 npm install
 ```
